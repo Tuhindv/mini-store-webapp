@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stridex Premium Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Stridex Collection</h1>
+    </header>
+
+    <div class="product-container" id="productContainer"></div>
+
+    <div id="myLightbox" class="lightbox" onclick="closeLightbox()">
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <span class="close-btn" onclick="closeLightbox()">← Back to Home</span>
+            <img id="lightboxImg" src="" alt="Product">
+            <div class="lightbox-info">
+                <h2 id="lightboxTitle"></h2>
+                <div id="lightboxPrice" class="price-box"></div>
+                <a href="#" id="orderNowBtn" class="lightbox-order-btn" target="_blank">Order Now via WhatsApp</a>
+            </div>
+            <div id="thumbnailContainer" class="thumbnail-container"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
